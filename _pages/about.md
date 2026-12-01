@@ -17,10 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a <del>second</del> third-year Ph.D. student in [Computer Science](https://www.cs.cityu.edu.hk/) at the [City University of Hong Kong](https://www.cityu.edu.hk/) supervised by Prof.[Cong Wang](https://www.cs.cityu.edu.hk/~congwang/). Before that, I obtained B.Eng. from Wuhan University.
+I am currently a final-year Ph.D. student in [Computer Science](https://www.cs.cityu.edu.hk/) at the [City University of Hong Kong](https://www.cityu.edu.hk/), supervised by Prof.[Cong Wang](https://www.cs.cityu.edu.hk/~congwang/). I am also a visiting Ph.D. student at [ETH Zürich](https://ethz.ch/), hosted by Prof.[Adrian Perrig](https://netsec.ethz.ch/people/aperrig/) in the [Network Security Group](https://netsec.ethz.ch/), where I work on networking for distributed LLM agent systems. Previously, I visited [Zhejiang University](https://www.zju.edu.cn/) and worked with Prof.[Yajin Zhou](https://yajin.org/) on LLM-based multi-agent smart contract auditing. Before that, I obtained my B.Eng. from Wuhan University.
 <!-- under the supervision of Prof.[Gao XUN]() -->
 
-My research interests lies at the intersection of cybersecurity and AI. Particularly, I am focused on exploring how advanced AI techniques can be leveraged to enhance existing privacy measures, including large language models, searchable encryption, and blockchain.
+My research lies at the intersection of security and AI, with a current focus on **LLM agent security**. On one side, I study how to secure LLM applications and agent systems, including agent guardrails, agent permission control, and prompt leakage in multi-tenant LLM serving. On the other side, I explore how LLMs and machine learning can strengthen security, such as smart contract auditing and risk estimation for encrypted databases.
+
+**I am expected to graduate in 2027 and am actively looking for job opportunities. Please feel free to reach out!**
 
 <!-- My research lies at the intersection of cybersecurity and AI. 
 Particularly, I am focused on exploring how advanced machine learning techniques can be leveraged to enhance existing privacy measures, including searchable encryption, blochchain, and in-vehicle networks. -->
