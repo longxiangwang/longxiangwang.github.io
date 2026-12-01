@@ -30,6 +30,8 @@ Particularly, I am focused on exploring how advanced machine learning techniques
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 Our paper "ForkSentry: LLM-enhanced Multi-agent Framework for Smart Contract Auditing in Forked Projects" was accepted by IEEE TDSC!
+- *2026.9*: &nbsp;🎉🎉 Our paper "TWIST: Private Tenant-Dedicated LLM Serving via Joint Model-Token Transformation" was accepted by ACM CCS 26!
 - *2026.2*: &nbsp;🎉🎉 Our paper "OptiLeak: Efficient Prompt Reconstruction via Reinforcement Learning in Multi-tenant LLM Services" is now available on arXiv!
 - *2025.1*: &nbsp;🎉🎉 Our paper "ALERT: Machine Learning-Enhanced Risk Estimation for Databases Supporting Encrypted Queries" was accepted by USENIX Security 25!
 - *2024.12*: &nbsp;🎉🎉 Our paper "CALM: Curiosity-Driven Auditing for Large Language Models" was accepted by AAAI 25 as a poster!
@@ -43,10 +45,18 @@ Particularly, I am focused on exploring how advanced machine learning techniques
   **Longxiang Wang**, Xiang Zheng, Xuhao Zhang, Yao Zhang, Ye Wu, Cong Wang   
   *arXiv preprint, 2026*
 
+- ["You're Right, Let Me Fix It": How LLM Agents Damage Correct Work When Falsely Accused](https://arxiv.org/abs/2609.32616) ![arXiv](https://img.shields.io/badge/arXiv-2026-green?style=flat-square)  
+  Xutao Mao, Rui Qian, **Longxiang Wang**, Xinjian Yi, Mingxuan Li, Linghan Chen, Yudong Gao, Xiang Zheng, Cong Wang   
+  *arXiv preprint, 2026*
+
 ## Conference Papers
 - [ALERT: Machine Learning-Enhanced Risk Estimation for Databases Supporting Encrypted Queries](https://www.usenix.org/conference/usenixsecurity25/presentation/wang-longxiang) ![CCF A](https://img.shields.io/badge/CCF-A-red?style=flat-square) ![USENIX SEC](https://img.shields.io/badge/USENIX%20SEC-2025-blue?style=flat-square)  
   **Longxiang Wang**\*, Lei Xu\*, Yufei Chen, Ying Zou, Cong Wang   
   *In Proc. of the 34th USENIX Security Symposium (**USENIX SEC’25**), 2025*
+
+- [TWIST: Private Tenant-Dedicated LLM Serving via Joint Model-Token Transformation](https://doi.org/10.1145/3830454.3846779) ![CCF A](https://img.shields.io/badge/CCF-A-red?style=flat-square) ![ACM CCS](https://img.shields.io/badge/ACM%20CCS-2026-blue?style=flat-square)  
+  Qizhi Zhang, Yufei Chen, Yu Lin, Wenqiang Ruan, Quanwei Cai, Daode Zhang, **Longxiang Wang**, Jue Hong, Ye Wu, Cong Wang   
+  *In Proc. of the 2026 ACM SIGSAC Conference on Computer and Communications Security (**CCS'26**), 2026*
 
 - [CALM: Curiosity-Driven Auditing for Large Language Models](https://arxiv.org/abs/2501.02997) ![CCF A](https://img.shields.io/badge/CCF-A-red?style=flat-square) ![AAAI 2025](https://img.shields.io/badge/AAAI-2025-blue?style=flat-square)  
   Xiang Zheng, **Longxiang Wang**, Yi Liu, Xingjun Ma, Chao Shen, Cong Wang   
@@ -68,6 +78,10 @@ Particularly, I am focused on exploring how advanced machine learning techniques
   Lin Mei, Chungen Xu, **Lei Xu**, Xingliang Yuan, and Joseph K. Liu  
   *IEEE Transactions on Dependable and Secure Computing (**TDSC**), 2024*   -->
  
+- [ForkSentry: LLM-enhanced Multi-agent Framework for Smart Contract Auditing in Forked Projects](#) ![CCF A](https://img.shields.io/badge/CCF-A-red?style=flat-square) ![TDSC 2026](https://img.shields.io/badge/TDSC-2026-blue?style=flat-square)  
+  **Longxiang Wang**, Yufeng Hu, Lei Wu, Yajin Zhou, Wei-Bin Lee, Cong Wang  
+  *IEEE Transactions on Dependable and Secure Computing (**TDSC**), 2026*  
+
 - [Deploying Intrusion Detection on In-Vehicle Networks: Challenges and Opportunities](https://ieeexplore.ieee.org/document/10738266) ![JCR Q1](https://img.shields.io/badge/JCR-Q1-purple?style=flat-square) ![MNET 2024](https://img.shields.io/badge/MNET-2024-blue?style=flat-square)  
   **Longxiang Wang**, Qingchuan Zhao, Wei-Bin Lee, Cong Wang  
   *IEEE Network Magazine, 2024*  
@@ -106,6 +120,8 @@ Particularly, I am focused on exploring how advanced machine learning techniques
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
 # 📖 Experiences and Educations
+- *2026.10 - To Date*, Visiting Ph.D. Student, supervised by Prof.[Adrian Perrig](https://netsec.ethz.ch/people/aperrig/), ETH Zürich.
+- *2024.12 - 2025.06*, Visiting Ph.D. Student, supervised by Prof.[Yajin Zhou](https://yajin.org/), Zhejiang University.
 - *2023.09 - To Date*, Ph.D. Student, suprvised by Prof.[Cong Wang](https://www.cs.cityu.edu.hk/~congwang/), Department of Computer Science, City University of Hong Kong.
 - *2019.09 - 2023.07*, Bachelor of Engineering, School of Electronic Information, Wuhan University. 
 
@@ -118,9 +134,13 @@ Particularly, I am focused on exploring how advanced machine learning techniques
 - 2021: Qshine
 - 2020: BlockApp -->
 
+## Conference Committee
+- USENIX Security 2026 Artifact Evaluation Committee (AEC)
+
 ## Reviewer and External Reviewer
 <!-- - AsiaCrypt 2024, AsiaCrypt 2023, Trustcom 2020, etc. -->
-- IEEE TDSC, etc.
+- Conference: ICLR 2026, ICML 2026
+- Journal: IEEE TDSC
 
 ## Teaching
 - Teaching Assistant, CS6290 Privacy-enhancing Technologies, Sem B, 2024-2025
