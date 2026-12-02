@@ -137,7 +137,7 @@ Particularly, I am focused on exploring how advanced machine learning techniques
 - 2020: BlockApp -->
 
 ## Conference Committee
-- USENIX Security 2026 Artifact Evaluation Committee (AEC)
+- USENIX Security 2026 Artifact Evaluation Committee (AEC), ⭐ **[Noteworthy Reviewer Recognition](https://secartifacts.github.io/usenixsec2026/awards#-noteworthy-reviewer-recognition)**
 
 ## Reviewer and External Reviewer
 <!-- - AsiaCrypt 2024, AsiaCrypt 2023, Trustcom 2020, etc. -->
